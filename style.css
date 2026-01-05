@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+body{
+    background-color: #dff6f6e4;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.card{
+    background: white;
+    width: 600px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.258);
+}
+
+.card h2{
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.subtitle{
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+
+.password-box{
+    display: flex;
+    gap:10px;
+    margin-bottom: 10px;
+}
+
+.password-box input{
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.password-box button{
+    background-color: #2aa198;
+    border: none;
+    color: white;
+    padding: 0 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.password-box button:active{
+    transform: scale(0.96);
+}
+.strength{
+    display: inline-block;
+    margin-bottom: 15px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.strength.weak{
+    color: #e74c3c;
+}
+
+.strength.medium{
+    color: #f39c12;
+}
+
+.strength.strong{
+    color: #27ae60;
+}
+
+
+.length{
+    margin-bottom: 20px;
+}
+
+.length label{
+    width: 100%;
+}
+
+.length input{
+    width: 80px;
+    text-align: center;
+}
+.options{
+    display: flex;
+    flex-direction: column;
+    gap:8px;
+    align-items: center;
+}
+
+/* responsive!! */
+@media (max-width: 480px){
+    .card{
+        width: 90%;
+    }
+}

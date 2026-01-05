@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h2>Password Generator</h2>
+            <p class="subtitle">
+                Create strong and secure passwords to keep your account safe online.
+            </p>
+        
+
+            <div class="password-box">
+                <input type="text" value=" B9Q4PDBYY" id="password" readonly>
+                <button id="copyBtn">Copy</button>
+            </div>
+
+
+            <span class="strength weak">Weak</span>
+
+            <div class="length">
+                <label>Password Length</label>
+                <input type="number" min="4" max="20" value="8">
+            </div>
+
+            <div class="options">
+                <label>
+                    <input type="checkbox" checked id="uppercase">
+                    Uppercase
+                </label>
+
+                <label>
+                    <input type="checkbox" id="lowercase">
+                    Lowercase
+                </label>
+
+                <label>
+                    <input type="checkbox" id="numbers">
+                    Numbers
+                </label>
+
+                <label>
+                    <input type="checkbox" id="symbols" checked>
+                    Special Characters
+                </label>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
